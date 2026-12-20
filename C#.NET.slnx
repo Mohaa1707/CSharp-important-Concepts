@@ -1,4 +1,5 @@
 <Solution>
   <Project Path="01-Class-and-Objects/01-Class-and-Objects.csproj" />
   <Project Path="02-Constructor/02-Constructor.csproj" />
+  <Project Path="03-Inheritance/03-Inheritance.csproj" Id="73adc1a8-7fcd-4bb3-ae13-2de89eddd8af" />
 </Solution>
